@@ -1,6 +1,10 @@
+<div align="center">
+  <img src="./qurvyl.svg" width="100%" alt="qurvyl banner"/>
+</div>
+
 <p align="center">
   <a href="https://github.com/qurvyl"><img src="https://img.shields.io/badge/GitHub-qurvyl-EDE4FB?style=flat-square&logo=github&logoColor=9B7BB8&labelColor=FDFBFF"/></a>
-  <a href="mailto:qurvyl@ya.ru"><img src="https://img.shields.io/badge/Email-you@example.com-F8DCE8?style=flat-square&logo=gmail&logoColor=C97FA8&labelColor=FDFBFF"/></a>
+  <a href="mailto:qurvyl@ya.ru"><img src="https://img.shields.io/badge/Email-qurvyl@ya.ru-F8DCE8?style=flat-square&logo=gmail&logoColor=C97FA8&labelColor=FDFBFF"/></a>
   <img src="https://img.shields.io/badge/Open_to_work-yes-F8DCE8?style=flat-square&labelColor=FDFBFF&color=E4D9F7"/>
 </p>
 
