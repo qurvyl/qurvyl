@@ -140,3 +140,7 @@ full-stack architecture, strict api contract typing.
 
 **web development** · React dev — *Dec 2024 → May 2025*
 client-side architecture under webapp constraints, persistent global state.
+
+<p align="center">
+  <a href="https://github.com/qurvyl/RESUME">check my resume</a>
+</p>
